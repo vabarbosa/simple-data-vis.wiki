@@ -156,8 +156,7 @@ Examples:
 	
 	
 	```
-  
-  
+
 <a href="#visapi" name="visapi"> </a>
 ## API
 
