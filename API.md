@@ -2,7 +2,7 @@
 
 - [Visualization with HTML Data Attribute](#htmlvis)
 - [Visualization with JavaScript](#jsvis)
-- [API](#api)
+- [API](#visapi)
 
 <a href="#htmlvis" name="htmlvis"> </a>
 ## Visualization with HTML Data Attribute  
@@ -156,10 +156,9 @@ Examples:
 	
 	
 	```
-
-<br/>
-<br/> 
-<a href="#api" name="api"> </a>
+  
+  
+<a href="#visapi" name="visapi"> </a>
 ## API
 
 ### attr(_name_, [_value_])  
