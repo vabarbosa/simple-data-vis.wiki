@@ -82,7 +82,7 @@ Examples:
 	SimpleDataVis('http://127.0.0.1:5984/mycouchdatabase/_design/mydesigndoc/_view/myviewname?group=true')
 	  .attr('type', 'bar-chart')
 	  .render('.datavischart')
-```
+	```
 
 - __Pie Chart__ from __Cloudant__ view (with callback when clicking on a pie chart segment)
 
