@@ -156,3 +156,11 @@ Visualizations can be rendered server side and the SVG returned to the client. S
 	  console.log('server starting on ' + appEnv.url)
 	})
 	```  
+
+  
+## More Info  
+  
+- [API](https://github.com/ibm-watson-data-lab/simple-data-vis/wiki/API)
+- [Visualizations](https://github.com/ibm-watson-data-lab/simple-data-vis/wiki/Visualizations)
+
+  
