@@ -13,3 +13,10 @@ Various visualizations are available to display the data. If no visualization is
 | timeline | `[{ key: "", date: d, value: n }, ...]` | `scatter`: true, if data point should not be connected | Timeline where each _value_ is plotted against the corresponding _date_. |
 | map-vis | `[{ key: "", geo: [long, lat], value: n }, ...]` | <ul><li>`tooltip`</li><li>`features`: [topojson](https://github.com/mbostock/topojson/wiki) features used for drawing the map</li></ul> | Map where each _value_ is plotted against the longitude and latitude as provided by _geo_. |
   
+  
+## More Info  
+  
+- [API](https://github.com/ibm-watson-data-lab/simple-data-vis/wiki/API)
+- [Samples](https://github.com/ibm-watson-data-lab/simple-data-vis/wiki/Samples)
+
+  
