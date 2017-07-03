@@ -3,7 +3,8 @@
 - [Sample Visualization with HTML Data Attribute](#htmlvis)
 - [Sample Visualization with JavaScript](#jsvis)
 - [Sample Visualization with Node,js](#nodejsvis)
-
+<br/>  
+  
 <a href="#htmlvis" name="htmlvis"> </a>
 ## Sample Visualization with HTML Data Attribute  
 
