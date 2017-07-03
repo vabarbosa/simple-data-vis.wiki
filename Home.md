@@ -7,3 +7,4 @@ Once installed the module can be used to render JSON Array data visually onto a 
 
 * [API](https://github.com/ibm-cds-labs/simple-data-vis/wiki/API)
 * [Visualizations](https://github.com/ibm-cds-labs/simple-data-vis/wiki/Visualizations)
+* [Samples](https://github.com/ibm-watson-data-lab/simple-data-vis/wiki/Samples)
