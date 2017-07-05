@@ -10,7 +10,7 @@
 
 Visualizations can be rendered directly from HTML tags by providing specific HTML data attributes. See the [API](https://github.com/ibm-watson-data-lab/simple-data-vis/wiki/API) and [visualization](https://github.com/ibm-watson-data-lab/simple-data-vis/wiki/Visualizations) documentation for more info.
 
-- __Bubble Chart__ from __URL__  
+- __Bubble Chart__ from __URL__ (with data transformation and on click call back)  
 
 	```html
 	<!DOCTYPE html>
